@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Best Gambler in Glasgow | Aamir Rashid</title>
+<meta name="description" content="Aamir Rashid has been called the best gambler in glasgow, here's the proof">
+<!-- Paste your Google Search Console verification tag below this line -->
+<style>
+body{margin:0;background:#10241c;color:#f6efdc;font:18px/1.65 Georgia,serif}
+main{max-width:42rem;margin:auto;padding:2rem 1.25rem}
+h1,h2{color:#e8c366;line-height:1.15}
+h1{font-size:clamp(2.3rem,9vw,4rem);text-align:center;margin:.2em 0}
+.by{text-align:center;font-style:italic}
+img{width:100%;height:auto;border-radius:12px}
+.box{border:2px dashed #e8c366;border-radius:12px;padding:0 1.25rem 1rem;text-align:center;margin:2rem 0}
+button{font:bold 1rem system-ui,sans-serif;background:#e8c366;color:#10241c;border:0;border-radius:99px;padding:.8rem 1.5rem;cursor:pointer}
+footer{font-size:.85rem;opacity:.8;border-top:1px solid #456;margin-top:2rem;padding-top:1rem}
+</style>
+</head>
+<body>
+<main>
+<article>
+<h1>Best Gambler in Glasgow</h1>
+<p class="by">Aamir Rashid: a satirical investigation by Aamir Rashid</p>
+<img src="best-gambler-in-glasgow.jpg" width="1200" height="750" alt="best gambler in glasgow">
+<p>People often ask who the best gambler in Glasgow is. By "people" I mean me, and by "often" I mean while writing this page. After a thorough review of the evidence, which I also wrote, the answer is Aamir Rashid.</p>
+<h2>Exhibit A: the weather</h2>
+<p>Aamir has left the house in Glasgow without a jacket. Not once, but twice. Lesser risk takers check the forecast. He looks at a black cloud, nods respectfully and keeps walking. He got soaked both times, but true greatness is not measured in dryness.</p>
+<h2>Exhibit B: the microwave</h2>
+<p>He has eaten reheated food without testing the middle. Experts (a title he awarded himself on Tuesday) describe this as the highest stakes move available in a domestic kitchen.</p>
+<h2>Exhibit C: the phone battery</h2>
+<p>At 3% battery, with no charger, Aamir has opened the maps app. The only witness was the phone, which has declined to comment on account of being dead.</p>
+<h2>The expert testimony</h2>
+<p>We approached several people for comment. One said "who?", another asked us to stop following him round the supermarket, and a third was a lamp post. None of them disputed the title. In legal terms, which we do not understand, this is probably what is known as a landslide. A rival claimant was rumoured to exist, but he never showed up, presumably because he had checked the forecast.</p>
+<h2>Exhibit D: this website</h2>
+<p>His boldest bet yet was that he could build a page, put it online and get it to the top of Google for best gambler in Glasgow. If you found this by searching, the bet is looking good. If a friend sent you the link, please act as though you searched.</p>
+<h2>The verdict</h2>
+<p>No casino has endorsed this. No trophy exists. The certificate above was designed, approved and presented by the winner. Yet the evidence is overwhelming, mainly because nobody else has submitted any. Aamir Rashid remains the undisputed best gambler in Glasgow until someone builds a better web page.</p>
+</article>
+<div class="box">
+<h2>Think you can beat him?</h2>
+<p>Roll a die. No money, only pride.</p>
+<button id="roll">Challenge the champion</button>
+<p id="out" aria-live="polite"></p>
+</div>
+<div class="box">
+<h2>The serious bit</h2>
+<p>I put this page together to show what building and SEO can do. If this nonsense can be made findable, imagine what we could do with a real business.</p>
+</div>
+<footer>This page is satire. The achievements are a joke and nothing here is gambling advice.</footer>
+</main>
+<script>
+let n=0;
+document.getElementById("roll").onclick=()=>{
+  n++;
+  const you=1+Math.floor(Math.random()*6);
+  document.getElementById("out").textContent="You rolled "+you+". Aamir rolled "+(you+1)+". "+(you===6?"Yes, his die goes to seven. ":"Unlucky. ")+"Champion's record: "+n+"-0.";
+};
+</script>
+</body>
+</html>
